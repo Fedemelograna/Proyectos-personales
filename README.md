@@ -1,0 +1,1 @@
+El script consiste en la ejecucion paso a paso de la tarea de descarga, limpieza y transformacion de datos. Para luego entrenar un modelo lineal. El objetivo es predecir la mediana de precios de las viviendas.
